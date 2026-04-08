@@ -1,0 +1,3 @@
+# Built-in Standard libraries are used for Log Analyzer
+# No external pip dependencies are required. 
+# You can execute main.py directly on standard Python 3.8+ environments.

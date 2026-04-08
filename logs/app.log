@@ -1,0 +1,24 @@
+[2023-10-27 10:29:50] [INFO] Application started successfully
+[2023-10-27 10:29:55] [INFO] User login successful
+[2023-10-27 10:30:01] [ERROR] Connection timeout to database
+[2023-10-27 10:30:05] [WARNING] Retrying database connection
+[2023-10-27 10:30:10] [ERROR] Connection timeout to database
+[2023-10-27 10:30:15] [ERROR] Connection timeout to database
+[2023-10-27 10:30:20] [ERROR] User authentication failed: connection refused
+[2023-10-27 10:30:25] [ERROR] Connection timeout to database
+[2023-10-27 10:30:30] [ERROR] Connection timeout to database
+[2023-10-27 10:30:35] [WARNING] Disk space usage above 80%
+[2023-10-27 10:30:40] [ERROR] Connection timeout to database
+[2023-10-27 10:30:45] [ERROR] Connection timeout to database
+[2023-10-27 10:30:50] [ERROR] API rate limit exceeded
+[2023-10-27 10:30:55] [ERROR] Connection timeout to database
+[2023-10-27 10:30:56] [ERROR] Connection timeout to database
+[2023-10-27 10:30:57] [ERROR] Connection timeout to database
+[2023-10-27 10:30:58] [ERROR] Connection timeout to database
+[2023-10-27 10:30:59] [ERROR] Connection timeout to database
+[2023-10-27 10:31:05] [INFO] Connection successfully established
+[2023-10-27 10:31:10] [INFO] Database sync complete
+[2023-10-27 10:31:15] [WARNING] High latency detected
+[2023-10-27 10:31:20] [ERROR] Timeout occurred during user sync
+[2023-10-27 10:31:25] [INFO] User sync retried and succeeded
+[2023-10-27 10:31:30] [ERROR] Cache node connection refused
